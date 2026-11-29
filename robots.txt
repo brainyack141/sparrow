@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://brainyack141.github.io/sparrow/sitemap.xml
+Sitemap: https://downloadsparrow.com/sitemap.xml
