@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brainyack141.github.io/sparrow/sitemap.xml
